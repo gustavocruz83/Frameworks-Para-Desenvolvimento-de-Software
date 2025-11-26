@@ -1,0 +1,27 @@
+/* Estilo para o card */
+    .card {
+        border-radius: 15px; /* Bordas arredondadas */
+        transition: all 0.3s ease; /* Transição suave ao passar o mouse */
+    }
+
+    /* Efeito de sombra mais forte quando o mouse passa sobre o card */
+    /* Complementa a classe shadow-lg usada no HTML */
+    .card:hover {
+        box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.25) !important; 
+    }
+
+    /* Centralizando a div do formulário */
+    /* Usamos min-vh-100 e py-5 no container do HTML para centralização e espaçamento, 
+       então essa classe não é estritamente necessária, mas mantida por segurança. */
+    .form-container {
+        margin-top: 50px;
+    }
+
+    /* Opcional: ajuste fino no rodapé para telas pequenas */
+    @media (max-width: 767.98px) { 
+        .toast-container {
+            bottom: 0 !important;
+            left: 50% !important;
+            transform: translateX(-50%) !important;
+        }
+    }
